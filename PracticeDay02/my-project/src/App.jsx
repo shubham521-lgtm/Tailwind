@@ -3,6 +3,7 @@ import Second from "./components/Second"
 import Third from "./components/Third"
 import Fourth from "./components/Fourth"
 import Fifth from "./components/Fifth"
+import Sixth from "./components/Sixth"
 
 function App() {
   
@@ -14,6 +15,7 @@ function App() {
    <Third/>
    <Fourth/>
    <Fifth/>
+   <Sixth/>
    </>
   )
 }
